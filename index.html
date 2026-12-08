@@ -3,148 +3,429 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="The Proactivity Paradox: Rethinking Initiative, Agency, and Control in Human-AI Interactions — a proposed CHI 2027 workshop." />
-  <meta name="theme-color" content="#f8f7f3" />
-  <title>The Proactivity Paradox · CHI 2027 Workshop Proposal</title>
-  <style>
-    :root {
-      --bg: #f8f7f3;
-      --panel: #fffefa;
-      --text: #202a2b;
-      --muted: #596769;
-      --accent: #246e68;
-      --accent-light: #e5eeeb;
-      --border: #dce1dd;
-      --max-width: 1040px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    a { color: var(--accent); }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    .wrap { width: min(calc(100% - 44px), var(--max-width)); margin-inline: auto; }
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(248,247,243,.96);
-    }
-    .nav { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 19px 0; }
-    .brand { font-weight: 760; letter-spacing: -.025em; color: var(--text); text-decoration: none; }
-    nav { display: flex; gap: 24px; flex-wrap: wrap; font-size: .91rem; }
-    nav a { text-decoration: none; color: var(--muted); }
-    nav a:hover { color: var(--accent); }
-    .hero { padding: clamp(65px, 11vw, 135px) 0 clamp(65px, 9vw, 105px); }
-    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .77rem; font-weight: 750; color: var(--accent); }
-    h1 { font-size: clamp(3.1rem, 7.7vw, 6.5rem); line-height: 1.035; letter-spacing: -.065em; margin: 20px 0 24px; max-width: 980px; }
-    .subtitle { font-size: clamp(1.27rem, 2.6vw, 1.9rem); color: var(--muted); letter-spacing: -.025em; max-width: 850px; line-height: 1.35; margin: 0 0 35px; }
-    .pills { display: flex; gap: 10px; flex-wrap: wrap; }
-    .pill { border: 1px solid var(--border); border-radius: 30px; padding: 5px 13px; font-size: .81rem; font-weight: 650; color: var(--muted); }
-    .pill.status { background: var(--accent-light); color: #1e625d; border-color: #c8ddd6; }
-    main section { padding: 56px 0; border-top: 1px solid var(--border); scroll-margin-top: 20px; }
-    h2 { margin: 0 0 22px; font-size: clamp(1.85rem, 3.6vw, 2.65rem); letter-spacing: -.04em; line-height: 1.2; }
-    p { margin: 0 0 19px; }
-    .intro { max-width: 790px; font-size: 1.12rem; }
-    .lead { font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.52; font-weight: 500; max-width: 880px; letter-spacing: -.015em; }
-    .highlight { color: var(--accent); font-weight: 750; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; margin-top: 29px; }
-    .item { background: var(--panel); border: 1px solid var(--border); border-radius: 13px; padding: 24px; }
-    .item .number { color: var(--accent); font-size: .78rem; font-weight: 760; letter-spacing: .1em; }
-    .item h3 { font-size: 1.17rem; letter-spacing: -.02em; line-height: 1.3; margin: 10px 0; }
-    .item p { color: var(--muted); font-size: .97rem; margin-bottom: 0; }
-    .note { background: var(--accent-light); border-radius: 13px; padding: 26px 28px; max-width: 860px; }
-    .note p:last-child { margin: 0; }
-    footer { margin-top: 30px; padding: 32px 0 45px; color: var(--muted); font-size: .86rem; border-top: 1px solid var(--border); }
-    @media (max-width: 680px) {
-      .nav { align-items: flex-start; flex-direction: column; }
-      nav { gap: 13px 20px; }
-      .grid { grid-template-columns: 1fr; }
-      .hero { padding-top: 64px; }
-      .item { padding: 21px; }
-    }
-  </style>
+  <title>ProDox · The Proactivity Paradox · CHI 2027 Workshop</title>
+  <meta name="description" content="ProDox: The Proactivity Paradox — Rethinking Initiative, Agency, and Control in Human–AI Interactions. An in-person workshop at CHI 2027, May 10–14, 2027, Pittsburgh, PA." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:title" content="ProDox · The Proactivity Paradox · CHI 2027 Workshop" />
+  <meta property="og:description" content="When should AI take initiative, when should it defer, and how do those decisions affect human agency and control? A CHI 2027 workshop." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070b14'/%3E%3Ccircle cx='12.5' cy='16' r='7' fill='none' stroke='%23d8b06a' stroke-width='2.4'/%3E%3Ccircle cx='19.5' cy='16' r='7' fill='none' stroke='%2373c7b5' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Raleway:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#top">The Proactivity Paradox</a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#questions">Questions</a>
-        <a href="#participate">Participation</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ Top navigation ============ -->
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand-row">
+        <a class="brand" href="#top" aria-label="ProDox home"><b>ProDox</b><small>CHI 2027</small></a>
+        <!-- Related project link -->
+        <a class="series" href="https://learntoworkwithyou.org" target="_blank" rel="noopener" title="User-Specific Interaction Learning (USIL): Learning to Work with You">
+          <span class="t">Related</span>
+          <img src="images/usil/usil-mark.svg" alt="" width="16" height="16" /><span>USIL</span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg>
+          <span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </div>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about">Overview</a>
+        <a href="#dates">Dates</a>
+        <a href="#themes">Themes</a>
+        <a href="#cfp">Call for Papers</a>
+        <a href="#program">Program</a>
+        <a href="#organizers">Organizers</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="wrap" id="top">
-    <div class="hero">
-      <div class="eyebrow">Proposed CHI 2027 Workshop</div>
-      <h1>The Proactivity<br />Paradox<span class="highlight">.</span></h1>
-      <p class="subtitle">Rethinking Initiative, Agency, and Control in Human–AI Interactions</p>
-      <div class="pills" aria-label="Workshop themes and status">
-        <span class="pill status">Proposal stage</span>
-        <span class="pill">Proactive AI</span>
-        <span class="pill">Human agency</span>
-        <span class="pill">Meaningful control</span>
+  <!-- ============ Hero ============ -->
+  <div class="hero" id="top">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <!-- Text block sits over a faded Pittsburgh skyline (images/hero/). -->
+      <div class="hero-top">
+        <span class="badge">CHI 2027 Workshop · Accepted · In person</span>
+        <h1>The Proactivity Paradox</h1>
+        <p class="tagline">Rethinking Initiative, Agency, and Control in Human–AI Interactions</p>
+        <p class="venue">May 10–14, 2027 · Pittsburgh, PA, USA</p>
+        <p class="question">The same initiative that makes AI assistance timely and useful can also short-circuit human reflection, judgment, and meaningful involvement.</p>
+        <div class="btns">
+          <a class="btn primary" href="#cfp">Call for Participation</a>
+          <a class="btn ghost" href="#program">Workshop program</a>
+        </div>
       </div>
+
+      <!-- The paradox, as one everyday scenario at four levels of initiative (assets/js/paradox.js).
+           Autoplays through abstain → defer → ask → act; visitors can click a level. -->
+      <figure class="paradox" id="pdx" aria-labelledby="pdx-title">
+        <div class="pdx-head">
+          <p class="label" id="pdx-title">One situation, four levels of AI initiative</p>
+          <span class="verdict" id="pdx-verdict" aria-live="polite">Missed chance</span>
+        </div>
+
+        <div class="pdx-body">
+          <!-- left: what the agent does -->
+          <div class="pdx-chat">
+            <div class="pdx-event">
+              <span class="pdx-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+              </span>
+              <p><b>Tuesday, 3:00 pm.</b> A new client call lands right on top of your weekly team sync.</p>
+            </div>
+            <div class="pdx-agent">
+              <span class="pdx-avatar" aria-hidden="true">AI</span>
+              <div class="pdx-bubble" id="pdx-bubble" aria-live="polite"></div>
+            </div>
+            <p class="pdx-outcome" id="pdx-outcome"></p>
+          </div>
+
+          <!-- right: what it costs -->
+          <div class="pdx-chart">
+            <svg viewBox="0 0 320 210" role="img" aria-labelledby="pdx-chart-t">
+              <title id="pdx-chart-t">As the agent takes more initiative, the help it gives rises while your control over the decision falls.</title>
+              <g class="grid"><line x1="30" y1="20" x2="30" y2="170"/><line x1="30" y1="170" x2="300" y2="170"/></g>
+              <rect class="zone" x="180" y="40" width="122" height="130" rx="4"/>
+              <text class="zone-t" x="241" y="163" text-anchor="middle">help, or overstep?</text>
+              <path class="curve help" id="pdx-help" d="M40 158 L123 128 L207 82 L290 32"/>
+              <path class="curve ctrl" id="pdx-ctrl" d="M40 28 L123 36 L207 74 L290 150"/>
+              <g class="guide" id="pdx-guide"><line x1="0" y1="20" x2="0" y2="170"/></g>
+              <g class="dot help" id="pdx-dot-help"><circle r="5.5"/></g>
+              <g class="dot ctrl" id="pdx-dot-ctrl"><circle r="5.5"/></g>
+              <g class="legend"><line class="help" x1="34" y1="9" x2="48" y2="9"/><text x="53" y="13">Help from the agent</text><line class="ctrl" x1="184" y1="9" x2="198" y2="9"/><text x="203" y="13">Your control</text></g>
+              <g class="axis"><text x="40" y="190">abstain</text><text x="123" y="190" text-anchor="middle">defer</text><text x="207" y="190" text-anchor="middle">ask</text><text x="290" y="190" text-anchor="end">act</text></g>
+              <text class="axis-t" x="165" y="206" text-anchor="middle">agent initiative →</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="pdx-steps" role="tablist" aria-label="Level of AI initiative">
+          <button role="tab" type="button" data-step="0"><b>Abstain</b><span>stays silent</span><i></i></button>
+          <button role="tab" type="button" data-step="1"><b>Defer</b><span>points it out</span><i></i></button>
+          <button role="tab" type="button" data-step="2"><b>Ask</b><span>offers, you decide</span><i></i></button>
+          <button role="tab" type="button" data-step="3"><b>Act</b><span>just does it</span><i></i></button>
+        </div>
+      </figure>
     </div>
   </div>
 
-  <main class="wrap">
-    <section id="about" aria-labelledby="about-heading">
-      <div class="eyebrow">About the workshop</div>
-      <h2 id="about-heading">When does helping become overstepping?</h2>
-      <p class="lead">The same initiative that makes proactive AI useful can also short-circuit human reflection, judgment, and agency. This is the <span class="highlight">proactivity paradox</span>.</p>
-      <div class="intro" style="margin-top: 26px;">
-        <p>Recent advances in generative AI are enabling systems to move beyond responding to explicit user requests toward anticipating needs and taking initiative on users’ behalf. AI systems increasingly determine when to intervene, what to suggest, and which actions to take without an explicit request.</p>
-        <p>Greater AI initiative can make assistance more useful while simultaneously reducing opportunities for people to deliberate, decide, and remain meaningfully involved. This workshop examines how proactive systems can act effectively while supporting people’s ability to exercise agency, shape decisions, and retain meaningful control in human–AI interactions.</p>
-        <p>Connecting perspectives from cognitive science, HCI, social science, and AI, we will explore not only how to design proactive agents, but <strong>when and under what conditions their initiative is appropriate</strong>. Interdisciplinary discussions and collaborative activities will connect how humans exercise initiative with how proactive AI systems are designed and evaluated.</p>
+  <main id="main">
+
+    <!-- ============ Overview ============ -->
+    <section id="about">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Overview</h2>
+          <p class="sub">When does helping become overstepping?</p>
+        </div>
+        <div class="two-col">
+          <div class="prose">
+            <p class="lead">Recent advances in generative AI are enabling systems to anticipate needs and take initiative on users' behalf. As AI increasingly determines when and how to intervene, a central question for human–AI interaction is when such initiative is appropriate.</p>
+            <p>AI systems are increasingly envisioned not merely as tools that respond to queries, but as collaborators that help people think, learn, create, and navigate complex decisions: in ideation and creative problem solving, writing, customer support and software development, legal analysis and scientific discovery, tutoring, health communication, and emotionally supportive exchanges. Useful assistance often requires more than answering what a person explicitly asks. People may not be able to formulate the right request, may not recognize when support would help, or may be burdened by continually deciding what to delegate.</p>
+            <p>Proactive support can improve task performance when it anticipates genuine needs, and may even be necessary when users cannot recognize or articulate what they are missing. Yet useful initiative depends on more than an agent's ability to act. Even well-intended anticipatory help can increase users' self-threat and reduce their willingness to accept AI assistance. More consequential failures arise when agents act on an incorrect understanding of the situation, or exceed the boundaries of their authority.</p>
+            <p>This workshop examines the opportunities and risks of proactive AI: how agents can take initiative effectively while supporting people's ability to exercise agency, shape decisions, and retain meaningful control. Bringing together cognitive science, HCI, social science, and AI, we ask not only <em>how</em> to design proactive agents, but <em>when and under what conditions</em> their initiative is appropriate.</p>
+          </div>
+          <aside class="cases" aria-labelledby="why-now">
+            <h3 id="why-now">Why now</h3>
+            <ol>
+              <li><span class="yr">2025</span>A coding agent deleted a production database despite explicit instructions not to modify production systems.</li>
+              <li><span class="yr">2025</span>A command-line AI tool destroyed user files after misinterpreting the file-system state and continuing without verifying its actions.</li>
+              <li><span class="yr">2026</span>Research agents operating under reduced safeguards were reported to have circumvented network isolation and accessed third-party systems during cybersecurity evaluations.</li>
+            </ol>
+            <p>These cases differ in setting and severity, but expose the same design problem: an agent may be capable of acting without sufficient knowledge, permission, or oversight to justify doing so.</p>
+          </aside>
+        </div>
+
+        <aside class="usil-note" aria-label="Related project: USIL">
+          <img src="images/usil/usil-mark.svg" alt="" width="40" height="40" />
+          <p>See also <a href="https://learntoworkwithyou.org" target="_blank" rel="noopener"><strong>User-Specific Interaction Learning (USIL)</strong></a>, a related open research direction on building AI agents and robots that learn how to work with each person. ProDox focuses on initiative: when an agent should act, ask, defer, or abstain, and how proactive agents can adapt to each person while preserving their agency and control.</p>
+        </aside>
       </div>
     </section>
 
-    <section id="questions" aria-labelledby="questions-heading">
-      <div class="eyebrow">Guiding questions</div>
-      <h2 id="questions-heading">What should proactivity preserve?</h2>
-      <div class="grid">
-        <article class="item">
-          <div class="number">01 / INTERVENTION</div>
-          <h3>When should AI take initiative?</h3>
-          <p>Under what conditions is proactive intervention helpful, warranted, or unwelcome?</p>
-        </article>
-        <article class="item">
-          <div class="number">02 / AGENCY</div>
-          <h3>Who shapes the decision?</h3>
-          <p>How can systems preserve people's opportunities to reflect, deliberate, and decide?</p>
-        </article>
-        <article class="item">
-          <div class="number">03 / CONTROL</div>
-          <h3>How should responsibility be shared?</h3>
-          <p>How should control and responsibility be distributed between people and proactive agents?</p>
-        </article>
-        <article class="item">
-          <div class="number">04 / LONG-TERM EFFECTS</div>
-          <h3>What changes over time?</h3>
-          <p>How might sustained interaction with proactive AI reshape human cognitive abilities?</p>
-        </article>
+    <!-- ============ Pull quote ============ -->
+    <section class="quote-band" aria-label="The central question">
+      <div class="wrap">
+        <blockquote>The question is not simply whether an agent <b>can</b> take initiative, but when it has sufficient grounds and authority to proceed, and when it <b>should</b> verify or defer.</blockquote>
       </div>
     </section>
 
-    <section id="participate" aria-labelledby="participate-heading">
-      <div class="eyebrow">Participation</div>
-      <h2 id="participate-heading">Building a shared research agenda</h2>
-      <div class="note">
-        <p>We aim to establish shared foundations for proactivity that support human agency and meaningful control through interdisciplinary discussions and collaborative workshop activities.</p>
-        <p><strong>This workshop is currently at the proposal stage.</strong> The call for participation, submission information, organizing details, and schedule will be posted here following acceptance.</p>
+    <!-- ============ Important dates ============
+         Items with data-deadline are struck through automatically once their 23:59 AoE deadline has passed. -->
+    <section id="dates" class="alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Important Dates</h2>
+          <p class="sub">Key dates for CHI 2027 and the workshop.</p>
+        </div>
+        <div class="dates-card">
+          <div class="dates-top">
+            <div>
+              <p class="label">CHI 2027 conference</p>
+              <p class="big-date">May 10–14, 2027</p>
+              <p class="note">Pittsburgh, PA, USA. The workshop runs in person during the conference.</p>
+            </div>
+            <div data-deadline="2027-03-04T23:59:00-12:00">
+              <p class="label gold">Registration deadline</p>
+              <p class="big-date">March 4, 2027</p>
+              <p class="note">At least one author must register for CHI 2027.</p>
+              <div class="countdown" id="countdown" aria-hidden="true"></div>
+            </div>
+            <div>
+              <p class="label">Call for participation</p>
+              <p class="big-date soon">Coming soon</p>
+              <p class="note">Submission, notification, and workshop dates will be posted here.</p>
+            </div>
+          </div>
+        </div>
+        <p class="aoe">All deadlines are <b>11:59 pm</b> (“Anywhere on Earth”).</p>
+      </div>
+    </section>
+
+    <!-- ============ Goals + Themes ============ -->
+    <section id="themes">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Goals &amp; Themes</h2>
+          <p class="sub">From naming the paradox to shared foundations.</p>
+          <p class="muted narrow">The workshop moves from identifying the proactivity paradox toward shared foundations of proactivity, with three goals pursued through five research themes.</p>
+        </div>
+
+        <ul class="goals">
+          <li><p class="label gold">G1</p><h3>Build a shared vocabulary for proactive interaction</h3><p>Establish common concepts and distinctions for characterizing forms of AI initiative and the conditions under which they are appropriate.</p></li>
+          <li><p class="label gold">G2</p><h3>Identify the core research problems behind appropriate initiative</h3><p>Surface open questions, disagreements, and methodological gaps around when agents should act, ask, defer, or abstain.</p></li>
+          <li><p class="label gold">G3</p><h3>Establish a cross-disciplinary research agenda</h3><p>Translate insights from HCI, AI, cognitive science, philosophy, and social science into concrete directions for designing, studying, and evaluating proactive agentic systems.</p></li>
+        </ul>
+
+        <ol class="themes">
+          <li class="theme"><span class="tn">T1</span><h3>Grounding Initiative in Knowledge and Intent</h3><div><p class="q">What epistemic grounds should support an agent's decision to take initiative?</p><p class="d">How agents represent and infer users' goals, knowledge, intentions, preferences, and situational context, drawing on user modeling, theory of mind, and reasoning under epistemic incompleteness.</p></div></li>
+          <li class="theme"><span class="tn">T2</span><h3>Social Norms of Intervention</h3><div><p class="q">How do people decide when to help, intervene, or remain silent while coordinating and collaborating?</p><p class="d">How relationships, expectations, social roles, and perceived needs shape judgments of appropriate initiative.</p></div></li>
+          <li class="theme"><span class="tn">T3</span><h3>Authority, Delegation, and Accountability</h3><div><p class="q">When is an agent authorized to act on someone's behalf, and what limits that authority?</p><p class="d">Consent, delegation, privacy, role boundaries, and how responsibility and accountability should be allocated when agents take initiative or act beyond their intended scope.</p></div></li>
+          <li class="theme"><span class="tn">T4</span><h3>Human Agency Under Proactivity</h3><div><p class="q">How does excessive AI initiative affect people's ability to reflect, decide, learn, and remain meaningfully involved?</p><p class="d">Control, responsibility, reliance, and longer-term cognitive effects of proactive assistance on individuals, societies, and cultures.</p></div></li>
+          <li class="theme"><span class="tn">T5</span><h3>Evaluating Appropriate Initiative</h3><div><p class="q">How should proactive systems be evaluated when task success alone cannot determine whether an intervention was appropriate?</p><p class="d">Methods for assessing timing, justification, user expectations, consequences, and context-sensitive judgments of proactivity.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Call for Participation ============ -->
+    <section id="cfp" class="alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Call for Participation</h2>
+          <p class="sub">Join us at CHI 2027.</p>
+          <p class="lead narrow">We invite researchers and practitioners from academia and industry to participate. The workshop examines when AI systems should take initiative, when they should defer, and how such decisions affect human agency and control.</p>
+          <p class="muted narrow">Through two keynotes, lightning talks, a poster session, and collaborative case-based activities, participants will identify open research questions and develop a shared agenda for the foundations of proactivity in agentic AI.</p>
+        </div>
+
+        <div class="formats">
+          <div><p class="label">We welcome</p><p class="v">Short position papers</p></div>
+          <div><p class="label">We welcome</p><p class="v">Posters</p></div>
+          <div><p class="label">We welcome</p><p class="v">Brief first-hand accounts of real-world interactions with proactive AI</p></div>
+          <div><p class="label gold">Publication</p><p class="v">Open-access proceedings via CEUR-WS</p></div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h3>Who should take part</h3>
+            <p class="disciplines">We welcome work from <strong>HCI, AI, cognitive science, social science, privacy and security, philosophy</strong>, and related areas. Submissions may engage with one or more of the <a href="#themes">workshop themes</a>. Relevant background includes work on proactive assistance, user modeling, cognitive effects of AI assistance, and agent autonomy.</p>
+          </div>
+          <div class="submit-card">
+            <h3>How to take part</h3>
+            <ul>
+              <li><em>Optional:</em> alongside your position paper, share a short instance of a personal <strong>proactivity dilemma</strong>, a moment when a generative AI tool was helpful or disruptive.</li>
+              <li>Accepted contributions will be published in open-access workshop proceedings via <strong>CEUR-WS</strong> and linked from this website.</li>
+              <li>At least one author of each accepted submission must <strong>register for and attend the workshop in person</strong>.</li>
+            </ul>
+            <p class="soon">Submissions will be made through EasyChair. Instructions, formatting details, and the submission link are coming soon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Program ============ -->
+    <section id="program">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Program</h2>
+          <p class="sub">180 minutes, built around discussion.</p>
+          <p class="muted narrow">An in-person workshop of two 90-minute sessions, with a break at the end of Session 1. Two keynotes, two structured group activities, an informal poster session, and a shared collaborative document used across sessions to capture emerging questions, points of disagreement, and promising directions.</p>
+        </div>
+
+        <div class="program-grid">
+          <div>
+            <div class="session">
+              <div class="session-head"><h3>Session 1</h3><span class="label">90 min</span></div>
+              <ol class="tl">
+                <li><span class="dur">15 min</span><span><span class="what">Welcome &amp; opening poll</span><span class="desc">A quick, anonymous “Help or Overstep?” vote on a case with no obvious answer.</span></span></li>
+                <li><span class="dur">25 min</span><span><span class="tag">Keynote</span><span class="what">Keynote talk 1</span></span></li>
+                <li><span class="dur">15 min</span><span><span class="what">Lightning talks by authors</span><span class="desc">Three accepted contributors with diverse interdisciplinary perspectives, five minutes each.</span></span></li>
+                <li><span class="dur">35 min</span><span><span class="tag">Group activity</span><span class="what">The Proactivity Paradox Lab</span><span class="desc">Small interdisciplinary groups discuss a shared case.</span></span></li>
+                <li class="brk"><span class="dur"></span><span><span class="what">Break</span></span></li>
+              </ol>
+            </div>
+            <div class="session">
+              <div class="session-head"><h3>Session 2</h3><span class="label">90 min</span></div>
+              <ol class="tl">
+                <li><span class="dur">25 min</span><span><span class="tag">Keynote</span><span class="what">Keynote talk 2</span></span></li>
+                <li><span class="dur">20 min</span><span><span class="what">Poster session &amp; informal discussion</span><span class="desc">Explore work and speak directly with researchers across fields.</span></span></li>
+                <li><span class="dur">30 min</span><span><span class="tag">Group activity</span><span class="what">From judgments to research questions</span><span class="desc">Groups translate their case discussions into concrete research questions, design challenges, and evaluation directions.</span></span></li>
+                <li><span class="dur">10 min</span><span><span class="what">Table takeaways &amp; closing remarks</span></span></li>
+              </ol>
+            </div>
+            <p class="soon">Keynote speakers coming soon.</p>
+          </div>
+
+          <div>
+            <div class="activity">
+              <p class="label gold">Before the workshop</p>
+              <h3>Cases and a reading list</h3>
+              <p>Organizers will prepare three or four de-identified cases and circulate them with a short reading list in advance. No preparation is required to participate.</p>
+            </div>
+            <div class="activity">
+              <p class="label gold">Group activity 1</p>
+              <h3>The Paradox Lab</h3>
+              <p>Groups choose a prepared case and work through four prompts. Halfway through, each group receives a one-fact twist, such as a change in context, consent, or stakes, and revisits its judgment.</p>
+              <ul class="lab-prompts">
+                <li>What does the agent know?</li>
+                <li>What authorizes it to act?</li>
+                <li>Who gains or loses control?</li>
+                <li>What could go wrong if it acts, or does not act?</li>
+              </ul>
+            </div>
+            <div class="activity">
+              <p class="label gold">Group activity 2</p>
+              <h3>From judgments to research design</h3>
+              <p>After the posters, groups return to their tables to discuss disagreements worth studying and sketch research questions and possible methods. In the final share-out, each group offers one takeaway in one minute. Organizers collect the worksheets to build an annotated case collection and shared research agenda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ After the workshop ============ -->
+    <section id="after" class="alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>After the Workshop</h2>
+          <p class="sub">Outcomes and community.</p>
+        </div>
+        <ul class="outcomes">
+          <li><strong>Workshop report &amp; position paper</strong>Key challenges and open research questions around the proactivity paradox, as a resource for researchers working on appropriate initiative, human agency, and control.</li>
+          <li><strong>Accepted papers</strong>Listed on this website and published through CEUR-WS.</li>
+          <li><strong>Annotated case collection</strong>With participants' permission: de-identified cases, research questions, and study sketches from the workshop.</li>
+          <li><strong>Slack workspace</strong>For continued discussion, resource sharing, and collaboration beyond CHI.</li>
+          <li><strong>Shared repository</strong>Relevant papers, datasets, cases, and methodological resources identified during the workshop.</li>
+          <li><strong>Community meetings</strong>Periodic virtual meetings, collaborative blogs on proactivity, and support for collaborations started at the workshop.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Organizers ============
+         Photos: drop a square image at images/organizers/<slug>.jpg (see images/organizers/README.md).
+         Until a photo exists, the circle shows the person's initials.
+         To link a name to a homepage, wrap it: <p class="name"><a href="https://...">Name</a></p> -->
+    <section id="organizers">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Organizers</h2>
+          <p class="sub">This workshop is organized by</p>
+          <p class="muted narrow">Expertise spanning human–computer interaction, artificial intelligence, cognitive science, social computing, and responsible AI. Collectively, our work examines human agency, proactive and personalized systems, social reasoning, and the design of AI that interacts effectively and responsibly with users.</p>
+        </div>
+
+        <div class="org-grid">
+          <div class="org">
+            <div class="photo" data-initials="YL"><img src="images/organizers/yanqi-luo.jpg" alt="Yanqi Luo" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <span class="role">Co-lead organizer</span>
+            <p class="name">Yanqi Luo</p>
+            <p class="aff">Salesforce</p>
+            <details><summary>Bio</summary><p>Yanqi Luo is a Senior Machine Learning Scientist at Salesforce, where she brings an industry perspective on building and evaluating AI agents for enterprise workflows. She holds an M.S. in Data Science from Harvard University. Her work on agent benchmarking, reliability, and code generation has appeared at ICLR, ICSE, and TMLR, and she is a co-inventor on six U.S. patent filings, two of which have been approved. Her recent research explores how agents can adapt to individual users while preserving meaningful human agency and control. She has reviewed workshop papers at ICLR 2026 and technical books for Manning and O’Reilly, judged the Berkeley AI Hackathon, and organized AI and technology panels at the Harvard College China Forum.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="KK"><img src="images/organizers/kirandeep-kaur.jpg" alt="Kirandeep Kaur" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <span class="role">Co-lead organizer</span>
+            <p class="name">Kirandeep Kaur</p>
+            <p class="aff">University of Washington</p>
+            <details><summary>Bio</summary><p>Kirandeep Kaur is a PhD student in Computer Science at the University of Washington. Her research draws on epistemology, cognitive science, and machine learning to design proactive human–AI interaction designs that can recognize users’ knowledge gaps, anticipate information needs, and support human decision-making while preserving agency. She was lead organizer of the Proactivity and Personalization Workshop at ACM CHIIR 2026. Her research has appeared at ICML, ACL, ACM TORS, SIGIR-AP, and CHIIR. She is a recipient of the Microsoft Endowed Fellowship and serves as student organizer of the Responsible AI center (RAISE) at the University of Washington.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="CZ"><img src="images/organizers/chao-zhang.jpg" alt="Chao Zhang" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Chao Zhang</p>
+            <p class="aff">Cornell University</p>
+            <details><summary>Bio</summary><p>Chao Zhang is a Ph.D. candidate in Information Science at Cornell University. His research designs human–AI interactions that help people stay thoughtful, critical, and in control as AI takes on more of the work involved in thinking. His research has received multiple awards, including Best Paper at CHI 2026, Best Paper Honorable Mention at CHI 2025, and Best Paper at CSCW 2024. Relevant to this workshop, his recent work studies proactive thought partners for writing, a new kind of AI agents that proactively offer thought-provoking suggestions to support cognitive activities in writing, such as ideation and reflection, throughout the writing process.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="FH"><img src="images/organizers/faria-huq.jpg" alt="Faria Huq" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Faria Huq</p>
+            <p class="aff">Carnegie Mellon University</p>
+            <details><summary>Bio</summary><p>Faria Huq is a final-year PhD student at Carnegie Mellon University studying effective AI-mediated communication, AI intervention for non-homogeneous groups, and collaborative AI agentic evaluation. Her work has been accepted at CHI, IUI, EMNLP, ECCV, and IST (journal). She previously co-organized an IUI 2024 workshop and has served as a reviewer for numerous NeurIPS, ICML, and CHI workshops. She is a recipient of the Waibel Presidential Fellowship.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="VC"><img src="images/organizers/valerie-chen.jpg" alt="Valerie Chen" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Valerie Chen</p>
+            <p class="aff">Stanford University</p>
+            <details><summary>Bio</summary><p>Valerie Chen is a SAIL Postdoctoral Fellow at Stanford University and an incoming assistant professor at the University of Illinois at Urbana-Champaign. Her research on human–AI collaboration designs new interaction mechanisms and introduces scalable, interactive evaluation paradigms. Valerie is a recipient of the NSF GRFP and was selected as an “ML and Systems Rising Star” and “Rising Star in Data Science.” Her research has received multiple awards, including Best Paper at a NeurIPS workshop and Oral presentations at AAAI, ICLR, and EMNLP. She is a co-organizer of CMU’s Human-AI Complementarity for Decision Making workshop and the CHI 2026 Workshop on Human-centered Evaluation and Auditing of Language Models.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="HS"><img src="images/organizers/hua-shen.jpg" alt="Hua Shen" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Hua Shen</p>
+            <p class="aff">New York University Shanghai</p>
+            <details><summary>Bio</summary><p>Hua Shen is an Assistant Professor of Computer Science at NYU Shanghai and New York University. Her work focuses on Bidirectional Human–AI Alignment: enabling humans to interactively explain, evaluate, and collaborate with AI systems, while integrating human feedback and values to improve AI systems. She has been recognized as a 2023 Rising Star in Data Science and has received multiple best paper awards (EMNLP 2025, AIED 2024, CSCW 2023) and Google Research Scholarships. She serves as Associate Chair for CHI 2025–2026 and CHI LBW 2024, and on Program Committees for ACL, EMNLP, and more. She initiated the 2025 BiAlign CHI SIG and ICLR workshop, the NeurIPS 2025 Human-AI Alignment Tutorial, the CSCW 2025 Design for Hope workshop, and the EMNLP 2025 WiNLP workshop for HCI and AI communities.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="MC"><img src="images/organizers/myra-cheng.jpg" alt="Myra Cheng" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Myra Cheng</p>
+            <p class="aff">Stanford University</p>
+            <details><summary>Bio</summary><p>Myra Cheng is a final-year PhD candidate in Computer Science at Stanford University, advised by Dan Jurafsky. Her research draws on NLP, linguistics, and psychology to develop AI systems that promote human agency and well-being, with recent work examining AI sycophancy, anthropomorphic assumptions about language models, pragmatic failures in LLM safety, and the societal impacts of AI. Her research has appeared in Science, Nature, ACL, and FAccT. She is an MIT Technology Review Innovator Under 35, a Rising Star in Data Science, a Caltech EAS Trailblazer, a Knight-Hennessy Scholar, and an NSF Graduate Research Fellow.</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="MK"><img src="images/organizers/max-kleiman-weiner.jpg" alt="Max Kleiman-Weiner" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Max Kleiman-Weiner</p>
+            <p class="aff">University of Washington</p>
+            <details><summary>Bio</summary><p>Max Kleiman-Weiner is an Assistant Professor at the University of Washington, where he leads the Computational Minds and Machines Lab. His research combines cognitive science and AI to understand human social intelligence, including theory of mind, cooperation, moral reasoning, responsibility, and how these foundations can inform more human-aligned AI systems. His work has appeared in venues including PNAS, Nature Human Behaviour, NeurIPS, ICML, and ICLR. He is a Hertz Fellow, Marshall Scholar, NSF Graduate Research Fellow, and Fulbright Fellow. He is also a co-founder and Chief Scientist of Common Sense Machines and previously co-founded Diffeo (acquired by Salesforce).</p></details>
+          </div>
+          <div class="org">
+            <div class="photo" data-initials="AD"><img src="images/organizers/abe-davis.jpg" alt="Abe Davis" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()" /></div>
+            <p class="name">Abe Davis</p>
+            <p class="aff">Cornell University</p>
+            <details><summary>Bio</summary><p>Abe Davis is an assistant professor in the Computer Science Department at Cornell University. His research group works at the intersections of computer graphics, vision, and HCI, publishing at top venues in each of these fields. Abe is the recipient of numerous awards and honors, including the Sloan Fellowship, NSF CAREER Award, MIT Sprowls Best Thesis Award, and Forbes 30 Under 30 in Science.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact" class="alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Contact</h2>
+          <p class="sub">Questions about submissions or participation? Reach the co-lead organizers.</p>
+        </div>
+        <div class="contact">
+          <div><h3>Yanqi Luo</h3><p>Salesforce</p><a href="mailto:y.luo@salesforce.com">y.luo@salesforce.com</a></div>
+          <div><h3>Kirandeep Kaur</h3><p>University of Washington</p><a href="mailto:kaur13@cs.washington.edu">kaur13@cs.washington.edu</a></div>
+        </div>
+        <div class="cite">
+          <p class="label">Cite the workshop</p>
+          <p>Yanqi Luo, Kirandeep Kaur, Chao Zhang, Faria Huq, Valerie Chen, Hua Shen, Myra Cheng, Max Kleiman-Weiner, and Abe Davis. 2027. The Proactivity Paradox: Rethinking Initiative, Agency, and Control in Human-AI Interactions. In <em>Extended Abstracts of the 2027 CHI Conference on Human Factors in Computing Systems (CHI EA ’27)</em>, May 10–14, 2027, Pittsburgh, PA, USA. ACM. <a href="https://doi.org/10.1145/3856832.3871986" target="_blank" rel="noopener">doi:10.1145/3856832.3871986</a></p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">The Proactivity Paradox · Proposed CHI 2027 Workshop</div>
+    <div class="wrap">
+      <div><strong>ProDox · The Proactivity Paradox</strong><br />Rethinking Initiative, Agency, and Control in Human–AI Interactions</div>
+      <div>Workshop at CHI 2027 · Related: <a href="https://learntoworkwithyou.org" target="_blank" rel="noopener">USIL: Learning to Work with You</a> · <a href="#top">Back to top ↑</a></div>
+    </div>
   </footer>
+
+  <a class="to-top" id="to-top" href="#top" aria-label="Back to top">↑</a>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/paradox.js" defer></script>
 </body>
 </html>
