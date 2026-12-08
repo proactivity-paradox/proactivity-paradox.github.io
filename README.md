@@ -15,4 +15,5 @@ Then open http://localhost:8000.
 ## Updating
 
 - **Organizer photos:** see [`images/organizers/README.md`](images/organizers/README.md).
+- **Hero background:** a faded Pittsburgh night skyline (public domain); source in [`images/hero/README.md`](images/hero/README.md).
 - **Coming soon:** sections without confirmed details show a single `class="soon"` note (participant dates, submission instructions, keynote speakers). Replace each note when the details are final: `grep -n 'class="soon' index.html`.
