@@ -40,6 +40,11 @@
         <a href="#organizers">Organizers</a>
         <a href="#contact">Contact</a>
       </nav>
+      <!-- Jumps to the "Stay in the loop" signup and puts the cursor in the email box -->
+      <a class="subscribe" href="#updates" aria-label="Get email updates">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="M3 5.5l7 5.5 7-5.5"/></svg>
+        <span>Get updates</span>
+      </a>
     </div>
   </header>
 
@@ -394,6 +399,28 @@
             <details><summary>Bio</summary><p>Abe Davis is an assistant professor in the Computer Science Department at Cornell University. His research group works at the intersections of computer graphics, vision, and HCI, publishing at top venues in each of these fields. Abe is the recipient of numerous awards and honors, including the Sloan Fellowship, NSF CAREER Award, MIT Sprowls Best Thesis Award, and Forbes 30 Under 30 in Science.</p></details>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ Stay in the loop ============
+         Sign-ups go to the "Proactivity Paradox Interest Form" (Google Form), so the emails land in its linked Google Sheet.
+         data-gform is the form's .../formResponse URL; data-gform-field is the Email question's entry id.
+         See "Mailing list" in README.md. If either is emptied, the button opens a pre-filled email to the organizers instead. -->
+    <section id="updates" class="updates" aria-labelledby="updates-title">
+      <div class="wrap">
+        <p class="label gold">Stay in the loop</p>
+        <h2 id="updates-title">Interested in the foundations of proactive AI?</h2>
+        <p class="updates-lead">Receive updates on the CHI 2027 workshop, submission deadlines, keynote speakers, and opportunities to participate.</p>
+        <form class="signup" id="signup" novalidate
+              data-gform="https://docs.google.com/forms/d/e/1FAIpQLScZgpqizoACE7dV3j96CtOkvG2zZuk6S5CxTyWLR3f2tAWLEQ/formResponse"
+              data-gform-field="entry.202612536"
+              data-fallback="y.luo@salesforce.com">
+          <label class="sr-only" for="signup-email">Your email address</label>
+          <input type="email" id="signup-email" name="email" placeholder="Your email address" autocomplete="email" required />
+          <button type="submit" class="btn primary">Keep me updated</button>
+        </form>
+        <p class="signup-msg" id="signup-msg" role="status" aria-live="polite"></p>
+        <p class="signup-note">Only relevant workshop updates. Unsubscribe at any time.</p>
       </div>
     </section>
 

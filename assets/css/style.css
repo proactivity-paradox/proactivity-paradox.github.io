@@ -89,11 +89,15 @@ strong { color: var(--text); font-weight: 700; }
 .series img { height: 16px; width: 16px; }
 .series span:not(.t):not(.sr-only) { color: #fff; font-weight: 700; }
 .series svg { width: 10px; height: 10px; }
-.nav { display: flex; gap: 2px; }
+.nav { display: flex; gap: 2px; margin-left: auto; }
 .nav a { position: relative; font-family: var(--display); font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, .8); text-decoration: none; padding: 10px 11px; white-space: nowrap; }
 .nav a::after { content: ""; position: absolute; left: 11px; right: 11px; bottom: 3px; height: 2px; background: var(--gold); transform: scaleX(0); transition: transform .25s; }
 .nav a:hover, .nav a.active { color: #fff; text-decoration: none; }
 .nav a.active::after, .nav a:hover::after { transform: scaleX(1); }
+/* "Get updates" email button, top right */
+.subscribe { flex: none; display: inline-flex; align-items: center; gap: 7px; padding: 7px 16px; border-radius: 50px; background: var(--gold); color: #10131a; font-family: var(--display); font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background .2s; }
+.subscribe:hover { background: #fff; color: #10131a; text-decoration: none; }
+.subscribe svg { width: 17px; height: 17px; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; isolation: isolate; overflow: hidden; }
@@ -336,6 +340,26 @@ main section.quote-band {
 .org details[open] summary::after { content: "–"; }
 .org details p { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--muted); text-align: left; }
 
+/* ---------- Stay in the loop (mailing-list signup) — dark band like the quote band ---------- */
+main section.updates {
+  --sec-bg: var(--bg); --head: #fff; --text: #f1f2f5; --muted: #a3a8b4; --accent: #d8b06a; --line: rgba(255, 255, 255, .18);
+  text-align: center; padding: 72px 0;
+  background: radial-gradient(80% 120% at 50% 100%, #142038 0%, var(--bg) 70%);
+}
+.updates .label { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; margin-bottom: 12px; }
+.updates h2 { text-transform: none; font-size: 32px; margin-bottom: 14px; }
+.updates-lead { max-width: 58ch; margin: 0 auto 28px; font-size: 17px; color: var(--text); }
+.signup { display: flex; gap: 10px; max-width: 520px; margin: 0 auto; }
+.signup input { flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 11px 20px; border-radius: 50px; border: 1px solid var(--line); background: rgba(255, 255, 255, .06); color: #fff; }
+.signup input::placeholder { color: var(--muted); }
+.signup input:focus { outline: none; border-color: var(--gold); background: rgba(255, 255, 255, .1); }
+.signup input[aria-invalid="true"] { border-color: var(--over); }
+.signup .btn { cursor: pointer; flex: none; }
+.signup .btn:disabled { opacity: .6; cursor: default; }
+.signup-msg { min-height: 1.5em; margin: 12px 0 0; font-size: 15px; color: var(--help); }
+.signup-msg.err { color: var(--over); }
+.signup-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+
 /* ---------- Contact + footer ---------- */
 .contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 760px; margin-inline: auto; }
 .contact > div { border: 1px solid var(--line); border-radius: 6px; padding: 24px; background: var(--panel); box-shadow: var(--shadow); text-align: center; }
@@ -356,13 +380,20 @@ footer a { color: var(--gold); }
 .to-top:hover { background: #fff; color: #10131a; text-decoration: none; }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .subscribe { padding: 8px; }
+  .subscribe span { display: none; }
+}
 @media (max-width: 1000px) {
+  .topbar .wrap { gap: 12px; }
   .nav a { padding: 10px 8px; font-size: 13px; }
   .nav a::after { left: 8px; right: 8px; }
 }
 @media (max-width: 900px) {
   .topbar .wrap { flex-direction: column; align-items: stretch; gap: 0; padding-top: 10px; }
   .nav { overflow-x: auto; margin: 0 -20px; padding: 2px 12px 4px; scrollbar-width: none; }
+  .topbar .wrap { position: relative; }
+  .subscribe { position: absolute; right: 0; top: 10px; padding: 6px 14px; font-size: 13px; }
   .nav::-webkit-scrollbar { display: none; }
   :root { --nav-h: 100px; }
   .two-col, .program-grid { grid-template-columns: 1fr; }
@@ -389,6 +420,8 @@ footer a { color: var(--gold); }
   .sec-head .sub { font-size: 16px; }
   h3 { font-size: 21px; }
   .quote-band blockquote { font-size: 22px; }
+  .updates h2 { font-size: 25px; }
+  .signup { flex-direction: column; }
   .outcomes, .contact { grid-template-columns: 1fr; }
   .org-grid { gap: 32px 12px; }
   .org { width: calc(50% - 6px); }
@@ -408,6 +441,8 @@ footer a { color: var(--gold); }
   .pdx-steps button b { font-size: 14px; }
   .pdx-steps button span { font-size: 11px; }
   .series span.t { display: none; }
+  .subscribe { padding: 7px; }
+  .subscribe span { display: none; }
 }
 @media (max-width: 380px) {
   .formats { grid-template-columns: 1fr; }
