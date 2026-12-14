@@ -1,6 +1,7 @@
 /* ProDox page behaviour. No dependencies.
    1. Strike through dates whose 23:59 AoE deadline has passed.
    2. Highlight the nav link for the section in view; show the back-to-top button after the hero.
+      2b. Send "Stay in the loop" sign-ups to the mailing list (a Google Form).
    3. Reveal content on scroll: elements fade up as they enter the viewport, cards in a row one after another. */
 (function () {
   'use strict';
@@ -35,6 +36,49 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* 2b. Mailing-list signup ("Stay in the loop").
+     Posts the email to a Google Form (data-gform + data-gform-field on #signup); Google Forms
+     doesn't allow reading the response cross-origin, so a sent request counts as success.
+     Without a configured form, opens a pre-filled email to the organizers instead. */
+  var signup = document.getElementById('signup');
+  if (signup) {
+    var email = signup.querySelector('input[type="email"]');
+    var btn = signup.querySelector('button');
+    var msg = document.getElementById('signup-msg');
+    var say = function (text, isErr) { msg.textContent = text; msg.classList.toggle('err', !!isErr); };
+    // The top-bar "Get updates" button scrolls here; put the cursor in the email box too.
+    document.querySelectorAll('a[href="#updates"]').forEach(function (a) {
+      a.addEventListener('click', function () { setTimeout(function () { email.focus({ preventScroll: true }); }, 50); });
+    });
+    signup.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var value = email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        email.setAttribute('aria-invalid', 'true');
+        say('Please enter a valid email address.', true);
+        email.focus();
+        return;
+      }
+      email.removeAttribute('aria-invalid');
+      var action = signup.dataset.gform, field = signup.dataset.gformField;
+      if (!action || !field) {
+        location.href = 'mailto:' + signup.dataset.fallback +
+          '?subject=' + encodeURIComponent('Subscribe: ProDox workshop updates') +
+          '&body=' + encodeURIComponent('Please add ' + value + ' to the ProDox (CHI 2027) workshop mailing list.');
+        say('Your email app should open with a short sign-up note. Just press send.');
+        return;
+      }
+      var body = new FormData();
+      body.append(field, value);
+      btn.disabled = true;
+      say('Signing you up…');
+      fetch(action, { method: 'POST', mode: 'no-cors', body: body })
+        .then(function () { signup.reset(); say('Thanks! You’re on the list for ProDox updates.'); })
+        .catch(function () { say('Something went wrong. Please try again, or email the organizers below.', true); })
+        .then(function () { btn.disabled = false; });
+    });
+  }
+
   /* 3. Reveal on scroll */
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) return; // content simply stays visible
@@ -50,6 +94,7 @@
     '.session', '.program-grid .activity', '#program .soon',
     '.outcomes > li',
     '.org',
+    '.updates .wrap > *',
     '.contact > div', '.cite'
   ].join(',');
 
