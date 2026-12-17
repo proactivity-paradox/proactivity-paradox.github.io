@@ -5,7 +5,7 @@
                    Each level shows what the agent says and what happens to you; the chart
                    shows help from the agent rising while your control over the decision falls.
                    Autoplays; clicking a level takes over for a while.
-   3. #countdown — days/hours/minutes to the CHI 2027 registration deadline. */
+   3. #countdown — days/hours/minutes to the next deadline in Important Dates (submission, notification, registration). */
 (function () {
   'use strict';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -213,8 +213,13 @@
   startSky();
 
   /* ---------------- 3. Countdown ---------------- */
+  // Counts down to the next Important Dates deadline that hasn't passed, shown inside that card.
   var cd = document.getElementById('countdown');
-  var deadline = Date.parse('2027-03-04T23:59:00-12:00');
+  var next = Array.prototype.filter.call(document.querySelectorAll('.dates-top [data-deadline]'), function (el) {
+    return Date.parse(el.dataset.deadline) > Date.now();
+  })[0];
+  if (cd && next) { next.appendChild(cd); next.classList.add('next'); }
+  var deadline = next ? Date.parse(next.dataset.deadline) : 0;
   function tick() {
     if (!cd) return;
     var ms = deadline - Date.now();

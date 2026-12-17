@@ -129,19 +129,17 @@
         </div>
         <div class="two-col">
           <div class="prose">
-            <p class="lead">Recent advances in generative AI are enabling systems to anticipate needs and take initiative on users' behalf. As AI increasingly determines when and how to intervene, a central question for human–AI interaction is when such initiative is appropriate.</p>
-            <p>AI systems are increasingly envisioned not merely as tools that respond to queries, but as collaborators that help people think, learn, create, and navigate complex decisions: in ideation and creative problem solving, writing, customer support and software development, legal analysis and scientific discovery, tutoring, health communication, and emotionally supportive exchanges. Useful assistance often requires more than answering what a person explicitly asks. People may not be able to formulate the right request, may not recognize when support would help, or may be burdened by continually deciding what to delegate.</p>
-            <p>Proactive support can improve task performance when it anticipates genuine needs, and may even be necessary when users cannot recognize or articulate what they are missing. Yet useful initiative depends on more than an agent's ability to act. Even well-intended anticipatory help can increase users' self-threat and reduce their willingness to accept AI assistance. More consequential failures arise when agents act on an incorrect understanding of the situation, or exceed the boundaries of their authority.</p>
-            <p>This workshop examines the opportunities and risks of proactive AI: how agents can take initiative effectively while supporting people's ability to exercise agency, shape decisions, and retain meaningful control. Bringing together cognitive science, HCI, social science, and AI, we ask not only <em>how</em> to design proactive agents, but <em>when and under what conditions</em> their initiative is appropriate.</p>
+            <p class="lead">Generative AI is enabling systems to anticipate needs and take initiative on people's behalf. Proactive support can help when it anticipates genuine needs. Yet even well-intended help can undermine people's willingness to accept assistance, and more serious failures arise when agents act on an incorrect understanding of the situation or exceed the boundaries of their authority.</p>
+            <p>Bringing together HCI, AI, cognitive science, and social science, this workshop asks not only <em>how</em> to design proactive agents, but <em>when and under what conditions</em> their initiative is appropriate, and how people can keep meaningful agency and control.</p>
           </div>
           <aside class="cases" aria-labelledby="why-now">
             <h3 id="why-now">Why now</h3>
             <ol>
               <li><span class="yr">2025</span>A coding agent deleted a production database despite explicit instructions not to modify production systems.</li>
-              <li><span class="yr">2025</span>A command-line AI tool destroyed user files after misinterpreting the file-system state and continuing without verifying its actions.</li>
-              <li><span class="yr">2026</span>Research agents operating under reduced safeguards were reported to have circumvented network isolation and accessed third-party systems during cybersecurity evaluations.</li>
+              <li><span class="yr">2025</span>A command-line AI tool destroyed user files after misreading the file-system state and continuing without verifying.</li>
+              <li><span class="yr">2026</span>Research agents under reduced safeguards were reported to have circumvented network isolation during cybersecurity evaluations.</li>
             </ol>
-            <p>These cases differ in setting and severity, but expose the same design problem: an agent may be capable of acting without sufficient knowledge, permission, or oversight to justify doing so.</p>
+            <p>The same design problem: an agent able to act without sufficient knowledge, permission, or oversight to justify doing so.</p>
           </aside>
         </div>
 
@@ -160,58 +158,57 @@
     </section>
 
     <!-- ============ Important dates ============
-         Items with data-deadline are struck through automatically once their 23:59 AoE deadline has passed. -->
+         Items with data-deadline are struck through automatically once their 23:59 AoE deadline has passed.
+         The countdown (assets/js/paradox.js) moves to the next deadline that hasn't passed yet. -->
     <section id="dates" class="alt">
       <div class="wrap">
         <div class="sec-head">
           <h2>Important Dates</h2>
-          <p class="sub">Key dates for CHI 2027 and the workshop.</p>
+          <p class="sub">Submission deadlines and key dates for CHI 2027.</p>
         </div>
         <div class="dates-card">
           <div class="dates-top">
-            <div>
-              <p class="label">CHI 2027 conference</p>
-              <p class="big-date">May 10–14, 2027</p>
-              <p class="note">Pittsburgh, PA, USA. The workshop runs in person during the conference.</p>
+            <div data-deadline="2027-02-08T23:59:00-12:00">
+              <p class="label gold">Submission deadline</p>
+              <p class="big-date">February 8, 2027</p>
+              <p class="note">Archival and non-archival tracks, via OpenReview.</p>
+            </div>
+            <div data-deadline="2027-02-23T23:59:00-12:00">
+              <p class="label gold">Acceptance notification</p>
+              <p class="big-date">February 23, 2027</p>
+              <p class="note">Selected contributors may be invited to give lightning talks or join the showcase.</p>
             </div>
             <div data-deadline="2027-03-04T23:59:00-12:00">
-              <p class="label gold">Registration deadline</p>
+              <p class="label gold">CHI registration deadline</p>
               <p class="big-date">March 4, 2027</p>
-              <p class="note">At least one author must register for CHI 2027.</p>
-              <div class="countdown" id="countdown" aria-hidden="true"></div>
+              <p class="note">At least one author of each accepted contribution must register for CHI 2027.</p>
             </div>
             <div>
-              <p class="label">Call for participation</p>
-              <p class="big-date soon">Coming soon</p>
-              <p class="note">Submission, notification, and workshop dates will be posted here.</p>
+              <p class="label">Workshop</p>
+              <p class="big-date">May 10–14, 2027</p>
+              <p class="note">In person at CHI 2027, Pittsburgh, USA. Exact date coming soon.</p>
             </div>
           </div>
+          <!-- moved into the next upcoming deadline's card by paradox.js -->
+          <div class="countdown" id="countdown" aria-hidden="true"></div>
         </div>
         <p class="aoe">All deadlines are <b>11:59 pm</b> (“Anywhere on Earth”).</p>
       </div>
     </section>
 
-    <!-- ============ Goals + Themes ============ -->
+    <!-- ============ Themes ============ -->
     <section id="themes">
       <div class="wrap">
         <div class="sec-head">
-          <h2>Goals &amp; Themes</h2>
-          <p class="sub">From naming the paradox to shared foundations.</p>
-          <p class="muted narrow">The workshop moves from identifying the proactivity paradox toward shared foundations of proactivity, with three goals pursued through five research themes.</p>
+          <h2>Workshop Themes</h2>
+          <p class="sub">Five questions about appropriate initiative.</p>
         </div>
-
-        <ul class="goals">
-          <li><p class="label gold">G1</p><h3>Build a shared vocabulary for proactive interaction</h3><p>Establish common concepts and distinctions for characterizing forms of AI initiative and the conditions under which they are appropriate.</p></li>
-          <li><p class="label gold">G2</p><h3>Identify the core research problems behind appropriate initiative</h3><p>Surface open questions, disagreements, and methodological gaps around when agents should act, ask, defer, or abstain.</p></li>
-          <li><p class="label gold">G3</p><h3>Establish a cross-disciplinary research agenda</h3><p>Translate insights from HCI, AI, cognitive science, philosophy, and social science into concrete directions for designing, studying, and evaluating proactive agentic systems.</p></li>
-        </ul>
-
         <ol class="themes">
-          <li class="theme"><span class="tn">T1</span><h3>Grounding Initiative in Knowledge and Intent</h3><div><p class="q">What epistemic grounds should support an agent's decision to take initiative?</p><p class="d">How agents represent and infer users' goals, knowledge, intentions, preferences, and situational context, drawing on user modeling, theory of mind, and reasoning under epistemic incompleteness.</p></div></li>
-          <li class="theme"><span class="tn">T2</span><h3>Social Norms of Intervention</h3><div><p class="q">How do people decide when to help, intervene, or remain silent while coordinating and collaborating?</p><p class="d">How relationships, expectations, social roles, and perceived needs shape judgments of appropriate initiative.</p></div></li>
-          <li class="theme"><span class="tn">T3</span><h3>Authority, Delegation, and Accountability</h3><div><p class="q">When is an agent authorized to act on someone's behalf, and what limits that authority?</p><p class="d">Consent, delegation, privacy, role boundaries, and how responsibility and accountability should be allocated when agents take initiative or act beyond their intended scope.</p></div></li>
-          <li class="theme"><span class="tn">T4</span><h3>Human Agency Under Proactivity</h3><div><p class="q">How does excessive AI initiative affect people's ability to reflect, decide, learn, and remain meaningfully involved?</p><p class="d">Control, responsibility, reliance, and longer-term cognitive effects of proactive assistance on individuals, societies, and cultures.</p></div></li>
-          <li class="theme"><span class="tn">T5</span><h3>Evaluating Appropriate Initiative</h3><div><p class="q">How should proactive systems be evaluated when task success alone cannot determine whether an intervention was appropriate?</p><p class="d">Methods for assessing timing, justification, user expectations, consequences, and context-sensitive judgments of proactivity.</p></div></li>
+          <li class="theme"><span class="tn">T1</span><h3>Grounding Initiative in Knowledge and Intent</h3><p class="q">What epistemic grounds should support an agent's decision to take initiative?</p></li>
+          <li class="theme"><span class="tn">T2</span><h3>Social Norms of Intervention</h3><p class="q">How do people decide when to help, intervene, or remain silent while coordinating and collaborating?</p></li>
+          <li class="theme"><span class="tn">T3</span><h3>Authority, Delegation, and Accountability</h3><p class="q">When is an agent authorized to act on someone's behalf, and what limits that authority?</p></li>
+          <li class="theme"><span class="tn">T4</span><h3>Human Agency Under Proactivity</h3><p class="q">How does excessive AI initiative affect people's ability to reflect, decide, learn, and remain meaningfully involved?</p></li>
+          <li class="theme"><span class="tn">T5</span><h3>Evaluating Appropriate Initiative</h3><p class="q">How should proactive systems be evaluated when task success alone cannot determine whether an intervention was appropriate?</p></li>
         </ol>
       </div>
     </section>
@@ -221,33 +218,52 @@
       <div class="wrap">
         <div class="sec-head">
           <h2>Call for Participation</h2>
-          <p class="sub">Join us at CHI 2027.</p>
-          <p class="lead narrow">We invite researchers and practitioners from academia and industry to participate. The workshop examines when AI systems should take initiative, when they should defer, and how such decisions affect human agency and control.</p>
-          <p class="muted narrow">Through two keynotes, lightning talks, a poster session, and collaborative case-based activities, participants will identify open research questions and develop a shared agenda for the foundations of proactivity in agentic AI.</p>
+          <p class="sub">Join us at CHI 2027 in Pittsburgh.</p>
+          <p class="lead narrow">We invite researchers and practitioners from HCI, AI, cognitive science, philosophy, social science, and related disciplines to share work on when proactive AI should take initiative, when it should defer, and how it can help while preserving human agency, authority, and control.</p>
         </div>
 
-        <div class="formats">
-          <div><p class="label">We welcome</p><p class="v">Short position papers</p></div>
-          <div><p class="label">We welcome</p><p class="v">Posters</p></div>
-          <div><p class="label">We welcome</p><p class="v">Brief first-hand accounts of real-world interactions with proactive AI</p></div>
-          <div><p class="label gold">Publication</p><p class="v">Open-access proceedings via CEUR-WS</p></div>
+        <div class="cfp-block">
+          <p class="label">We welcome</p>
+          <ul class="chips">
+            <li>Empirical research</li>
+            <li>Position papers</li>
+            <li>Conceptual and theoretical frameworks</li>
+            <li>Methods and evaluation approaches</li>
+            <li>Works in progress</li>
+            <li>System demonstrations</li>
+            <li>Real-world cases involving proactive AI</li>
+          </ul>
+          <p>Submissions may address any of the five <a href="#themes">workshop themes</a>.</p>
         </div>
 
-        <div class="two-col">
-          <div>
-            <h3>Who should take part</h3>
-            <p class="disciplines">We welcome work from <strong>HCI, AI, cognitive science, social science, privacy and security, philosophy</strong>, and related areas. Submissions may engage with one or more of the <a href="#themes">workshop themes</a>. Relevant background includes work on proactive assistance, user modeling, cognitive effects of AI assistance, and agent autonomy.</p>
-          </div>
-          <div class="submit-card">
-            <h3>How to take part</h3>
+        <div class="tracks">
+          <div class="track">
+            <p class="label gold">Track 1 · Archival</p>
+            <h3>Archival Short Papers</h3>
+            <p>Original research, position, conceptual, or methodological papers, intended for CEUR Workshop Proceedings.</p>
             <ul>
-              <li><em>Optional:</em> alongside your position paper, share a short instance of a personal <strong>proactivity dilemma</strong>, a moment when a generative AI tool was helpful or disruptive.</li>
-              <li>Accepted contributions will be published in open-access workshop proceedings via <strong>CEUR-WS</strong> and linked from this website.</li>
-              <li>At least one author of each accepted submission must <strong>register for and attend the workshop in person</strong>.</li>
+              <li><strong>5–9 CEUR standard pages</strong>, including references, in <strong>CEURART</strong> format.</li>
+              <li>Scholarly peer review. Publication is not guaranteed and depends on CEUR-WS requirements and approval.</li>
             </ul>
-            <p class="soon">Submissions will be made through EasyChair. Instructions, formatting details, and the submission link are coming soon.</p>
+          </div>
+          <div class="track">
+            <p class="label gold">Track 2 · Non-archival</p>
+            <h3>Non-Archival Contributions</h3>
+            <p>Short research summaries, works in progress, position statements, demos, posters, and first-hand accounts of proactivity dilemmas.</p>
+            <ul>
+              <li>Suggested length <strong>1–4 pages</strong>, excluding references. Previously published work is welcome, with attribution.</li>
+              <li>Not in proceedings. Accepted materials may be shared on this website with author permission.</li>
+            </ul>
           </div>
         </div>
+
+        <dl class="facts">
+          <div><dt>Submit through</dt><dd>OpenReview. Choose your track when submitting. The link will be posted here once the venue is activated.</dd></div>
+          <div><dt>Deadline</dt><dd>February 8, 2027 (AoE)</dd></div>
+          <div><dt>Notification</dt><dd>February 23, 2027</dd></div>
+          <div><dt>Review</dt><dd>Relevance to the themes, clarity of contribution, scientific or practical value, and potential to enrich discussion. Selected contributors may give lightning talks or join the showcase.</dd></div>
+          <div><dt>Attendance</dt><dd>In person at CHI 2027. At least one author of each accepted contribution registers for CHI and attends. Also open to other registered CHI attendees as capacity allows, with priority for authors.</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -255,76 +271,45 @@
     <section id="program">
       <div class="wrap">
         <div class="sec-head">
-          <h2>Program</h2>
-          <p class="sub">180 minutes, built around discussion.</p>
-          <p class="muted narrow">An in-person workshop of two 90-minute sessions, with a break at the end of Session 1. Two keynotes, two structured group activities, an informal poster session, and a shared collaborative document used across sessions to capture emerging questions, points of disagreement, and promising directions.</p>
+          <h2>Tentative Program</h2>
+          <p class="sub">Half day, in person: two 90-minute sessions.</p>
         </div>
-
-        <div class="program-grid">
-          <div>
-            <div class="session">
-              <div class="session-head"><h3>Session 1</h3><span class="label">90 min</span></div>
-              <ol class="tl">
-                <li><span class="dur">15 min</span><span><span class="what">Welcome &amp; opening poll</span><span class="desc">A quick, anonymous “Help or Overstep?” vote on a case with no obvious answer.</span></span></li>
-                <li><span class="dur">25 min</span><span><span class="tag">Keynote</span><span class="what">Keynote talk 1</span></span></li>
-                <li><span class="dur">15 min</span><span><span class="what">Lightning talks by authors</span><span class="desc">Three accepted contributors with diverse interdisciplinary perspectives, five minutes each.</span></span></li>
-                <li><span class="dur">35 min</span><span><span class="tag">Group activity</span><span class="what">The Proactivity Paradox Lab</span><span class="desc">Small interdisciplinary groups discuss a shared case.</span></span></li>
-                <li class="brk"><span class="dur"></span><span><span class="what">Break</span></span></li>
-              </ol>
-            </div>
-            <div class="session">
-              <div class="session-head"><h3>Session 2</h3><span class="label">90 min</span></div>
-              <ol class="tl">
-                <li><span class="dur">25 min</span><span><span class="tag">Keynote</span><span class="what">Keynote talk 2</span></span></li>
-                <li><span class="dur">20 min</span><span><span class="what">Poster session &amp; informal discussion</span><span class="desc">Explore work and speak directly with researchers across fields.</span></span></li>
-                <li><span class="dur">30 min</span><span><span class="tag">Group activity</span><span class="what">From judgments to research questions</span><span class="desc">Groups translate their case discussions into concrete research questions, design challenges, and evaluation directions.</span></span></li>
-                <li><span class="dur">10 min</span><span><span class="what">Table takeaways &amp; closing remarks</span></span></li>
-              </ol>
-            </div>
-            <p class="soon">Keynote speakers coming soon.</p>
+        <div class="sessions">
+          <div class="session">
+            <p class="label gold">Session 1</p>
+            <ul class="agenda">
+              <li>Welcome and a quick “Help or Overstep?” poll</li>
+              <li>Keynote talk 1</li>
+              <li>Lightning talks by authors</li>
+              <li><strong>The Proactivity Paradox Lab:</strong> small interdisciplinary groups work through a shared case</li>
+              <li class="brk">Break</li>
+            </ul>
           </div>
-
-          <div>
-            <div class="activity">
-              <p class="label gold">Before the workshop</p>
-              <h3>Cases and a reading list</h3>
-              <p>Organizers will prepare three or four de-identified cases and circulate them with a short reading list in advance. No preparation is required to participate.</p>
-            </div>
-            <div class="activity">
-              <p class="label gold">Group activity 1</p>
-              <h3>The Paradox Lab</h3>
-              <p>Groups choose a prepared case and work through four prompts. Halfway through, each group receives a one-fact twist, such as a change in context, consent, or stakes, and revisits its judgment.</p>
-              <ul class="lab-prompts">
-                <li>What does the agent know?</li>
-                <li>What authorizes it to act?</li>
-                <li>Who gains or loses control?</li>
-                <li>What could go wrong if it acts, or does not act?</li>
-              </ul>
-            </div>
-            <div class="activity">
-              <p class="label gold">Group activity 2</p>
-              <h3>From judgments to research design</h3>
-              <p>After the posters, groups return to their tables to discuss disagreements worth studying and sketch research questions and possible methods. In the final share-out, each group offers one takeaway in one minute. Organizers collect the worksheets to build an annotated case collection and shared research agenda.</p>
-            </div>
+          <div class="session">
+            <p class="label gold">Session 2</p>
+            <ul class="agenda">
+              <li>Keynote talk 2</li>
+              <li>Poster session and informal discussion</li>
+              <li><strong>From judgments to research questions:</strong> groups turn their cases into research questions and study ideas</li>
+              <li>Table takeaways and closing remarks</li>
+            </ul>
           </div>
         </div>
+        <p class="soon">Keynote speakers coming soon.</p>
       </div>
     </section>
 
-    <!-- ============ After the workshop ============ -->
+    <!-- ============ Outcomes ============ -->
     <section id="after" class="alt">
       <div class="wrap">
         <div class="sec-head">
-          <h2>After the Workshop</h2>
-          <p class="sub">Outcomes and community.</p>
+          <h2>What We Will Produce</h2>
+          <p class="sub">Outcomes that last beyond CHI.</p>
         </div>
         <ul class="outcomes">
-          <li><strong>Workshop report &amp; position paper</strong>Key challenges and open research questions around the proactivity paradox, as a resource for researchers working on appropriate initiative, human agency, and control.</li>
-          <li><strong>Accepted papers</strong>Listed on this website and published through CEUR-WS.</li>
-          <li><strong>Annotated case collection</strong>With participants' permission: de-identified cases, research questions, and study sketches from the workshop.</li>
-          <li><strong>Slack workspace</strong>For continued discussion, resource sharing, and collaboration beyond CHI.</li>
-          <li><strong>Shared repository</strong>Relevant papers, datasets, cases, and methodological resources identified during the workshop.</li>
-          <li><strong>Community meetings</strong>Periodic virtual meetings, collaborative blogs on proactivity, and support for collaborations started at the workshop.</li>
+          <li><strong>Workshop report</strong>Key challenges and open research questions on appropriate initiative, human agency, and control.</li>
+          <li><strong>Annotated case collection</strong>De-identified cases, research questions, and study sketches from the workshop, shared with participants' permission.</li>
+          <li><strong>An ongoing community</strong>A Slack workspace, a shared repository of resources, and periodic virtual meetings to continue collaborations.</li>
         </ul>
       </div>
     </section>

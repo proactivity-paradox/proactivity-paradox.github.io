@@ -2,7 +2,7 @@
 
 Website for **ProDox — The Proactivity Paradox: Rethinking Initiative, Agency, and Control in Human–AI Interactions**, a workshop at CHI 2027.
 
-Plain static site for GitHub Pages: `index.html` + `assets/css/style.css` + `assets/js/paradox.js` (hero starfield, the paradox demo: one calendar scenario at four levels of AI initiative, and the registration countdown) + `assets/js/site.js` (past-deadline strike-through, nav highlighting, back-to-top, mailing-list signup, fade-in on scroll), no build step.
+Plain static site for GitHub Pages: `index.html` + `assets/css/style.css` + `assets/js/paradox.js` (hero starfield, the paradox demo: one calendar scenario at four levels of AI initiative, and the countdown to the next deadline) + `assets/js/site.js` (past-deadline strike-through, nav highlighting, back-to-top, mailing-list signup, fade-in on scroll), no build step.
 
 ## Preview locally
 
@@ -16,7 +16,7 @@ Then open http://localhost:8000.
 
 - **Organizer photos:** see [`images/organizers/README.md`](images/organizers/README.md).
 - **Hero background:** a faded Pittsburgh night skyline (public domain); source in [`images/hero/README.md`](images/hero/README.md).
-- **Coming soon:** sections without confirmed details show a single `class="soon"` note (participant dates, submission instructions, keynote speakers). Replace each note when the details are final: `grep -n 'class="soon' index.html`.
+- **Coming soon:** still to fill in when final: keynote speakers (the `class="soon"` note in Program), the OpenReview link (the "Submit through" row in Call for Participation), and the exact workshop day (the Workshop card in Important Dates): `grep -n -i 'soon\|openreview' index.html`.
 
 ## Mailing list ("Stay in the loop")
 
