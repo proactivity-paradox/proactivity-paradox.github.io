@@ -16,7 +16,7 @@ Then open http://localhost:8000.
 
 - **Organizer photos:** see [`images/organizers/README.md`](images/organizers/README.md).
 - **Hero background:** a faded Pittsburgh night skyline (public domain); source in [`images/hero/README.md`](images/hero/README.md).
-- **Coming soon:** still to fill in when final: keynote speakers (the `class="soon"` note in Program), the OpenReview link (the "Submit through" row in Call for Participation), and the exact workshop day (the Workshop card in Important Dates): `grep -n -i 'soon\|openreview' index.html`.
+- **Coming soon:** still to fill in when final: keynote speakers (the `class="soon"` note in Program) and the exact workshop day (the Workshop card in Important Dates): `grep -n -i 'soon' index.html`. The OpenReview venue link appears in the Submission deadline card, the "Submit through" row and the "Submit on OpenReview" button.
 
 ## Mailing list ("Stay in the loop")
 

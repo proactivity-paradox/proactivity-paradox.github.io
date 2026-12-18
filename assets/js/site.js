@@ -90,7 +90,7 @@
     '.quote-band blockquote',
     '.dates-card', '.aoe',
     '.themes > li',
-    '.cfp-block', '.track', '.facts',
+    '.cfp-block', '.tracks-head', '.track', '.dilemma', '.facts', '.cfp-cta', '.reviewers',
     '.session', '#program .soon',
     '.outcomes > li',
     '.org',

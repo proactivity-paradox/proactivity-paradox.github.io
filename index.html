@@ -153,7 +153,7 @@
     <!-- ============ Pull quote ============ -->
     <section class="quote-band" aria-label="The central question">
       <div class="wrap">
-        <blockquote>The question is not simply whether an agent <b>can</b> take initiative, but when it has sufficient grounds and authority to proceed, and when it <b>should</b> verify or defer.</blockquote>
+        <blockquote><span class="ql">The question is not simply whether an agent <b>can</b> take initiative,</span> <span class="ql">but when it has sufficient grounds and authority to proceed,</span> <span class="ql">and when it <b>should</b> verify or defer.</span></blockquote>
       </div>
     </section>
 
@@ -171,12 +171,12 @@
             <div data-deadline="2027-02-08T23:59:00-12:00">
               <p class="label gold">Submission deadline</p>
               <p class="big-date">February 8, 2027</p>
-              <p class="note">Archival and non-archival tracks, via OpenReview.</p>
+              <p class="note">Archival and non-archival tracks, via <a href="https://openreview.net/group?id=ACM.org/CHI/2027/Workshop/ProDox" target="_blank" rel="noopener">OpenReview</a>.</p>
             </div>
-            <div data-deadline="2027-02-23T23:59:00-12:00">
-              <p class="label gold">Acceptance notification</p>
-              <p class="big-date">February 23, 2027</p>
-              <p class="note">Selected contributors may be invited to give lightning talks or join the showcase.</p>
+            <div data-deadline="2027-02-25T23:59:00-12:00">
+              <p class="label gold">Author notification</p>
+              <p class="big-date">February 25, 2027</p>
+              <p class="note">Accepted contributors may be invited to give lightning talks, join digital poster-style discussions, or contribute to case-based activities.</p>
             </div>
             <div data-deadline="2027-03-04T23:59:00-12:00">
               <p class="label gold">CHI registration deadline</p>
@@ -219,51 +219,99 @@
         <div class="sec-head">
           <h2>Call for Participation</h2>
           <p class="sub">Join us at CHI 2027 in Pittsburgh.</p>
-          <p class="lead narrow">We invite researchers and practitioners from HCI, AI, cognitive science, philosophy, social science, and related disciplines to share work on when proactive AI should take initiative, when it should defer, and how it can help while preserving human agency, authority, and control.</p>
         </div>
 
         <div class="cfp-block">
-          <p class="label">We welcome</p>
-          <ul class="chips">
-            <li>Empirical research</li>
-            <li>Position papers</li>
-            <li>Conceptual and theoretical frameworks</li>
-            <li>Methods and evaluation approaches</li>
-            <li>Works in progress</li>
-            <li>System demonstrations</li>
-            <li>Real-world cases involving proactive AI</li>
-          </ul>
-          <p>Submissions may address any of the five <a href="#themes">workshop themes</a>.</p>
+          <div class="cfp-text">
+            <p class="lead">We invite researchers and practitioners from HCI, AI, cognitive science, philosophy, social science, and related disciplines to share work on when proactive AI should take initiative, when it should defer, and how it can help while preserving human agency, authority, and control.</p>
+            <p>Submissions may address any of the five <a href="#themes">workshop themes</a>.</p>
+          </div>
+          <div class="cfp-welcome">
+            <p class="label">We welcome</p>
+            <ul class="chips">
+              <li>Empirical research</li>
+              <li>Position papers</li>
+              <li>Conceptual and theoretical frameworks</li>
+              <li>Methods and evaluation approaches</li>
+              <li>Works in progress</li>
+              <li>System demonstrations</li>
+              <li>Real-world cases involving proactive AI</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tracks-head">
+          <p class="label">Submission formats and publication</p>
+          <p>Two tracks support both early-stage research discussions and archival workshop publications.</p>
         </div>
 
         <div class="tracks">
           <div class="track">
-            <p class="label gold">Track 1 · Archival</p>
-            <h3>Archival Short Papers</h3>
-            <p>Original research, position, conceptual, or methodological papers, intended for CEUR Workshop Proceedings.</p>
+            <p class="label gold">Track 1 · Non-archival</p>
+            <h3>Non-Archival Contributions</h3>
+            <p class="track-len">2–4 pages, excluding references</p>
+            <p>Short research papers, position papers, works in progress, case studies, and discussions of previously published research.</p>
             <ul>
-              <li><strong>5–9 CEUR standard pages</strong>, including references, in <strong>CEURART</strong> format.</li>
-              <li>Scholarly peer review. Publication is not guaranteed and depends on CEUR-WS requirements and approval.</li>
+              <li><strong>Format:</strong> ACM single-column submission template (LaTeX or Word).</li>
+              <li><strong>Length:</strong> 2–4 pages, excluding references.</li>
+              <li><strong>Previously published work:</strong> Authors may submit their existing published paper in its original format or provide a 2–4-page summary, clearly citing the original publication.</li>
+              <li><strong>Publication:</strong> Accepted contributions will be presented or discussed at the workshop but will not be published in archival proceedings.</li>
             </ul>
+            <p class="track-links"><a href="https://www.overleaf.com/latex/templates/acm-conference-proceedings-primary-article-template/wbvnghjbzwpc" target="_blank" rel="noopener">ACM LaTeX template (Overleaf) ↗</a><a href="https://chi2027.acm.org/chi-publication-formats/" target="_blank" rel="noopener">ACM Word template ↗</a></p>
           </div>
           <div class="track">
-            <p class="label gold">Track 2 · Non-archival</p>
-            <h3>Non-Archival Contributions</h3>
-            <p>Short research summaries, works in progress, position statements, demos, posters, and first-hand accounts of proactivity dilemmas.</p>
+            <p class="label gold">Track 2 · Archival (CEUR-WS)</p>
+            <h3>Archival Short Papers</h3>
+            <p class="track-len">5–9 CEUR standard pages</p>
+            <p>Original, unpublished short research papers and substantive position papers.</p>
             <ul>
-              <li>Suggested length <strong>1–4 pages</strong>, excluding references. Previously published work is welcome, with attribution.</li>
-              <li>Not in proceedings. Accepted materials may be shared on this website with author permission.</li>
+              <li><strong>Format:</strong> Official CEURART single-column template.</li>
+              <li><strong>Length:</strong> 5–9 CEUR standard pages of substantive material.</li>
+              <li><strong>Publication:</strong> Eligible accepted papers are intended for CEUR Workshop Proceedings, subject to publisher requirements and approval.</li>
             </ul>
+            <p class="track-links"><a href="https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/wqyfdgftmcfw" target="_blank" rel="noopener">CEURART template (Overleaf) ↗</a></p>
+          </div>
+        </div>
+
+        <div class="dilemma">
+          <div>
+            <p class="label gold">Required for both tracks</p>
+            <h3>First-Hand Proactivity Dilemma</h3>
+            <p>Each submission must include at least one brief first-hand account of an interaction with proactive or agentic AI (approximately <strong>100–250 words</strong>), submitted through a separate field in OpenReview.</p>
+            <p>Describe the situation, what the AI did, whether its initiative was helpful or problematic, and what behavior might have been more appropriate.</p>
+          </div>
+          <div>
+            <p class="label">Examples include</p>
+            <ul>
+              <li>An AI coding agent modifying files without requesting approval.</li>
+              <li>An AI writing assistant interrupting the author's thought process with unsolicited suggestions.</li>
+              <li>An AI calendar assistant proactively rescheduling a meeting.</li>
+              <li>An AI tutor offering guidance before a student has finished thinking through a problem.</li>
+            </ul>
+            <p class="dilemma-note">Positive, negative, and ambiguous experiences are all welcome. Please avoid including confidential or identifying information. Examples will not be publicly reproduced or used in workshop materials without the contributor's permission.</p>
           </div>
         </div>
 
         <dl class="facts">
-          <div><dt>Submit through</dt><dd>OpenReview. Choose your track when submitting. The link will be posted here once the venue is activated.</dd></div>
-          <div><dt>Deadline</dt><dd>February 8, 2027 (AoE)</dd></div>
-          <div><dt>Notification</dt><dd>February 23, 2027</dd></div>
-          <div><dt>Review</dt><dd>Relevance to the themes, clarity of contribution, scientific or practical value, and potential to enrich discussion. Selected contributors may give lightning talks or join the showcase.</dd></div>
-          <div><dt>Attendance</dt><dd>In person at CHI 2027. At least one author of each accepted contribution registers for CHI and attends. Also open to other registered CHI attendees as capacity allows, with priority for authors.</dd></div>
+          <div><dt>Submit through</dt><dd>PDF via <a href="https://openreview.net/group?id=ACM.org/CHI/2027/Workshop/ProDox" target="_blank" rel="noopener">the ProDox venue on OpenReview</a>. Choose your track when submitting.</dd></div>
+          <div><dt>Deadline</dt><dd>February 8, 2027 (Anywhere on Earth)</dd></div>
+          <div><dt>Notification</dt><dd>February 25, 2027</dd></div>
+          <div><dt>Review</dt><dd>Relevance to the themes, clarity of contribution, scientific or practical value, and potential to enrich discussion.</dd></div>
+          <div><dt>Presentation</dt><dd>Accepted contributors may be invited to give lightning talks, participate in digital poster-style discussions, or contribute to collaborative case-based activities.</dd></div>
+          <div><dt>Attendance</dt><dd>At least one author of each accepted contribution must register for CHI 2027 and attend the workshop in person. The workshop is also open to other registered CHI attendees, subject to room capacity, with priority given to authors of accepted contributions.</dd></div>
         </dl>
+
+        <p class="cfp-cta"><a class="btn primary" href="https://openreview.net/group?id=ACM.org/CHI/2027/Workshop/ProDox" target="_blank" rel="noopener">Submit on OpenReview ↗</a></p>
+
+        <div class="reviewers" id="reviewers">
+          <div>
+            <p class="label gold">Call for reviewers</p>
+            <h3>Interested in Reviewing?</h3>
+            <p>Researchers and practitioners from HCI, AI, cognitive science, social science, philosophy, and related fields are welcome to review for ProDox. Fill in the short interest form, and we will reach out based on your expertise and the workshop's needs.</p>
+            <p class="reviewers-note">Completing the form does not constitute a commitment to review.</p>
+          </div>
+          <a class="btn outline" href="https://docs.google.com/forms/d/e/1FAIpQLSeMoFFASpeZe8mJBSxZVdTbe6iT8exkIaVuKGT_3Xfvmy7kfw/viewform" target="_blank" rel="noopener">Reviewer interest form ↗</a>
+        </div>
       </div>
     </section>
 
